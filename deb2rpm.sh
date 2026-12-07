@@ -189,6 +189,7 @@ HDR="$WORK/header"
 %define _rpmfilename %%{NAME}-%%{VERSION}-%%{RELEASE}.%%{ARCH}.rpm
 %define _unpackaged_files_terminate_build 0
 %define _build_id_links none
+%define _buildhost localhost
 %define debug_package %{nil}
 %global __os_install_post %{nil}
 %global __brp_mangle_shebangs %{nil}
